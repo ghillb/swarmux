@@ -1,7 +1,7 @@
 title: "swarmux"
 tagline: "Agent-native tmux swarm orchestration"
 description: "Local tmux control plane for coding tasks."
-url: "http://gerohillebrandt.de"
+url: "https://ghillb.github.io"
 baseurl: "/swarmux"
 markdown: kramdown
 highlighter: rouge
